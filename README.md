@@ -32,10 +32,6 @@ The project features a modern web application built with Reflex:
 * **Features:** Drag-and-drop upload, real-time clustering, cluster visualization
 * **Run:** `cd frontend && reflex run`
 
-### Streamlit App (Alternative)
-* **File:** `streamlit_app.py`
-* **Description:** Simple web interface using Streamlit
-* **Run:** `streamlit run streamlit_app.py`
 
 ## 🚀 Execution Order and File Description
 
