@@ -1,5 +1,7 @@
 # 📸 PicSort - Intelligent Image Clustering Tool
 
+> **Archived.** Side project from November 2025, no longer maintained.
+
 PicSort is an automatic clustering system designed to organize large collections of images using AI. It uses deep learning (ResNet50 + HDBSCAN) to group similar images without manual labeling, featuring a modern web interface built with Reflex.
 
 ## 🎥 Demo
